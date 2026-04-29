@@ -162,22 +162,12 @@ GET /api/feed/videos?cursor=0&limit=6
         "id": "video_001",
         "title": "海边落日的一分钟",
         "description": "晚风、浪花和刚刚好的橘色天空",
-        "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-        "cover_url": "https://picsum.photos/seed/video-001/720/1280",
-        "duration": 15,
-        "width": 720,
-        "height": 1280,
+        "url": "https://statica.xuantu.pro/zdx_test_case/gallery_photos/index.html",
         "author": {
           "id": "user_101",
           "nickname": "小岛摄影",
           "avatar_url": "https://i.pravatar.cc/150?img=12",
           "verified": true
-        },
-        "music": {
-          "id": "music_001",
-          "title": "Sunset Walk",
-          "author": "Mock Beats",
-          "duration": 28
         },
         "stats": {
           "like_count": 12843,

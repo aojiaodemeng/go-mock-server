@@ -20,13 +20,6 @@ type Author struct {
 	Verified  bool   `json:"verified"`
 }
 
-type Music struct {
-	ID       string `json:"id"`
-	Title    string `json:"title"`
-	Author   string `json:"author"`
-	Duration int    `json:"duration"`
-}
-
 type VideoStats struct {
 	LikeCount    int `json:"like_count"`
 	CommentCount int `json:"comment_count"`
@@ -39,13 +32,8 @@ type VideoItem struct {
 	ID          string     `json:"id"`
 	Title       string     `json:"title"`
 	Description string     `json:"description"`
-	VideoURL    string     `json:"video_url"`
-	CoverURL    string     `json:"cover_url"`
-	Duration    int        `json:"duration"`
-	Width       int        `json:"width"`
-	Height      int        `json:"height"`
+	URL         string     `json:"url"`
 	Author      Author     `json:"author"`
-	Music       Music      `json:"music"`
 	Stats       VideoStats `json:"stats"`
 	Tags        []string   `json:"tags"`
 	IsLiked     bool       `json:"is_liked"`
